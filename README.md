@@ -4,6 +4,8 @@ Upload all files in this folder to the root of the GitHub repository.
 
 Included:
 - Center-aligned homepage hero.
+- Countdown appears immediately below the homepage Register Now button.
+- Removed the “Ideas into impact” event-highlights section from the homepage.
 - Lavender, white, soft-blue and purple visual theme.
 - Separate About, Schedule, Domains and Contact pages.
 - Domains and Problem Statement Guidelines from the organizer's supplied text.
